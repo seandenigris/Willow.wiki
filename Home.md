@@ -2,6 +2,8 @@
 
 Initial component development is much easier with the Calypso browser. The "should be implemented" protocol shows you all the messages you *must* respond to.
 
+The minimum implementation of a `WAApplication` is `#applicationTitle` (class side), `#handlerName` (class side), `#componentSupplierForApplication`, `#jQueryLibrary` and `#contentView`.
+
 ## Questions
 
 - Since a `WillowApplication` is a `WAComponent`, why does it go through the trouble to declare a `#contentView` to be rendered, instead of just rendering itself like in vanilla Seaside? What is the benefit?
