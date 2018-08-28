@@ -2,7 +2,11 @@
 
 Initial component development is much easier with the Calypso browser. The "should be implemented" protocol shows you all the messages you *must* respond to.
 
-The minimum implementation of a `WAApplication` is `#applicationTitle` (class side), `#handlerName` (class side), `#componentSupplierForApplication`, `#jQueryLibrary` and `#contentView`.
+The minimum implementation of a `WillowApplication` is `#applicationTitle` (class side), `#handlerName` (class side), `#componentSupplierForApplication`, `#jQueryLibrary` and `#contentView`.
+
+Like any other Seaside app, `#renderContentOn:` is where the magic happens.
+
+From [this nice presentation](https://youtu.be/JezITRHCBuc?list=PLCGAAdUizzH027lLWKXh_44cGuEsay7-R), a motivation for Willow is to wrap common web tasks. To this end, some 
 
 ## Questions
 
